@@ -12,6 +12,8 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.NavigationUIDemo2"
         tools:targetApi="31">
+
+        <activity android:name="com.example.navigationuidemo2.ui.AddTenant.AddTenantActivity" />
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -23,6 +25,7 @@
         </activity>
 
         <activity android:name=".AddTenant" />
+
 
     </application>
 
